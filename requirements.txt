@@ -1,0 +1,8 @@
+langchain
+langchain-google-genai
+langchain-community
+pandas
+sqlalchemy
+python-dotenv
+fastapi
+uvicorn
